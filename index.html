@@ -527,7 +527,7 @@ function showGrowth() {
   const S = DATA.screen;
   $('gmain').innerHTML = `
   <h1>幼兒發展階段</h1>
-  <p class="lead2">每個孩子都有自己的步調。下面寫的是這個年紀「常見」的樣子。若對照後，孩子現階段能力有所差異，請先行跟你的社工討論，或是前往臺東的<a href="https://www.tacdei.org.tw/" target="_blank" rel="noopener">臺灣兒童發展早期療育協會</a>進行諮詢（聯絡方式在下方）。</p>
+  <p class="lead2">每個孩子都有自己的步調。下面寫的是這個年紀「常見」的樣子。若對照後，孩子現階段能力有所差異，請先行跟你的社工討論，或是前往臺東的<a href="https://www.tacdei.org.tw/" target="_blank" rel="noopener">臺灣兒童發展早期療育協會</a>或<a href="https://www.tswaa.org.tw/" target="_blank" rel="noopener">好事日常教育基金會</a>進行諮詢（聯絡方式在下方）。</p>
   <section aria-label="各年齡發展">
   <div class="chips" role="group" aria-label="選擇年齡">${DATA.growth.map(g => `<button type="button" data-g="${g.id}">${g.label}</button>`).join('')}</div>
   <div id="gbody"></div>
